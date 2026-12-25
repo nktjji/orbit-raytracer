@@ -109,3 +109,4 @@ The tests cover intersections from inside and outside a sphere, total internal r
 The scene uses only spheres. The sky and sun are analytic approximations. Glass refracts camera paths, but direct shadow rays treat glass as opaque, so the renderer does not resolve focused caustics. Low sample counts leave visible noise.
 
 Inspired by Peter Shirley, Trevor David Black and Steve Hollasch's [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html).
+This is my first project. I used AI while working on the code and this README. I would really appreciate honest feedback on what I could improve.
